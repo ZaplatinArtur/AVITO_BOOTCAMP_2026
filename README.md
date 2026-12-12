@@ -2,7 +2,7 @@
 
 [Открыть ноутбук](solution.ipynb) · [Зависимости](requirements.txt)
 
-**Результат на Stepik — macro-F1 0,91714.** Файл сформирован моделью автоматически, без ручных исправлений.
+**Результат на Stepik — macro-F1 0,91714.**
 
 | Goods | Realty | Services | Transport |
 | ---: | ---: | ---: | ---: |
